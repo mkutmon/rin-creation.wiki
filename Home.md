@@ -1,0 +1,1 @@
+Welcome to the rin-creation wiki!
