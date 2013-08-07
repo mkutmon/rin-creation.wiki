@@ -31,7 +31,9 @@
 
 **4. Run the tool with all required arguments**
 
-`java -cp conversion.jar cytargetlinker.conversion.MiRecords -i miRecords_version4.csv --bridgeDbFile Hs_Derby_20120602.bridge mirbase-v19.bridge -o mirecords-hsa-2013-04-27.xgmml --organism "Homo sapiens" -v "2013-04-27"`
+```
+java -cp conversion.jar cytargetlinker.conversion.MiRecords -i miRecords_version4.csv --bridgeDbFile Hs_Derby_20120602.bridge mirbase-v19.bridge -o mirecords-hsa-2013-04-27.xgmml --organism "Homo sapiens" -v "2013-04-27"
+```
 
 * _-i_ -> input file downloaded in step 1
 * _--bridgeDbFile_ -> list both bridge files downloaded in step 2 (adapt if you have another version or species)
