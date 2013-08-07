@@ -4,7 +4,7 @@
 * Download the latest release of miRecords.
 * Open the .xls file in Excel and save it as a comma-separated file (.csv) with tab as the delimiter. 
 
-** Download the identifier mapping databases from BridgeDb**
+**Download the identifier mapping databases from BridgeDb**
 
 * Download the database for gene products for the relevant species from [http://bridgedb.org/data/gene_database/](http://bridgedb.org/data/gene_database/)
   * Hs_Derby_xxxxxxxx.bridge = Homo sapiens
