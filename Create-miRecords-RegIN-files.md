@@ -25,7 +25,7 @@
   * Run 'ant' to create the jar file
   * You can find the jar file in the newly created 'dist' directory
 
-* Download the latest uploaded conversion.jar file from [https://github.com/mkutmon/rin-creation](https://github.com/mkutmon/rin-creation) - check conversion-xxxx-xx-xx.jar. If you are using this jar, you also need to download the dependencies.zip file which contains the lib directory with all the dependencies that is needed to run the jar.
+* Download the latest uploaded conversion.jar file from [https://github.com/mkutmon/rin-creation](https://github.com/mkutmon/rin-creation) - check conversion-xxxx-xx-xx.jar. If you are using this jar, you also need to download the dependencies.zip file which contains the lib directory with all the dependencies that are needed to run the jar.
 
 ***
 
