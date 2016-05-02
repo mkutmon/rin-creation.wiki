@@ -2,7 +2,7 @@
 
 * Go to [http://mirecords.biolead.org/download.php](http://mirecords.biolead.org/download.php) 
 * Download the latest release of miRecords.
-* Open the .xls file in Excel and save it as a comma-separated file (.csv) with tab as the delimiter. 
+* Open the .xls file in Excel and save it as a tab-delimited file (.tab). 
 
 ***
 
@@ -30,9 +30,13 @@
 ***
 
 **4. Run the tool with all required arguments**
-
+For example,
 ```
-java -cp conversion.jar cytargetlinker.conversion.MiRecords -i miRecords_version4.csv --bridgeDbFile Hs_Derby_20120602.bridge mirbase-v19.bridge -o mirecords-hsa-2013-04-27.xgmml --organism "Homo sapiens" -v "2013-04-27"
+java -cp conversion.jar cytargetlinker.conversion.MiRecords -i miRecords_version4.tab --bridgeDbFile Hs_Derby_20120602.bridge mirbase-v19.bridge -o mirecords-hsa-2013-04-27.xgmml --organism "Homo sapiens" -v "2013-04-27"
+```
+or, 
+```
+java -cp conversion.jar cytargetlinker.conversion.MirTarBase -i hsa_MTI.tab --bridgeDbFile Hs_Derby_Ensembl_83.bridge mirbase-v19.bridge -o mirtarbase-hsa-6.1.xgmml --organism "Homo sapiens" -v "2016-05-02
 ```
 
 * _-i_ -> input file downloaded in step 1
